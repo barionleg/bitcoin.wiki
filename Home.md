@@ -1,5 +1,9 @@
 [Welcome to the bitcoin wiki!](https://github.com/barionleg/bitcoin/wiki/Home/)
 
+lokalt: documents/db/...
+
+moskva\browser\DBeaverPortable\App\DBeaver\p2\org.eclipse.equinox.p2.engine\profileRegistry\DefaultProfile.profile\.data
+
 
 https://github.com/barionleg/bitcoin/tree/master/contrib/linearize
 
